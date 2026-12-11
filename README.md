@@ -4,6 +4,8 @@ Play a piano or acoustic guitar **in the air**. Your webcam tracks your hands: t
 
 One HTML file. No install, no account, no server code. Video and audio stay in your browser.
 
+**Live demo:** [i-play.pages.dev](https://i-play.pages.dev/)
+
 ## Quick start
 
 1. Download `i-play.html`.
